@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2D6B93A3-66EF-A0CA-2DD1-ADD03DA93D1D" name="TeamManager">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-22 00:31:25 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="TeamManagementID" id="FB7ABAB1-0B38-FB6B-243B-1B31A821D2B2">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-22 00:31:25 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Age" id="A678B1FE-E405-EEA5-3B72-555E0C77A357">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-22 00:31:25 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Role" id="B79A771E-557D-5FFD-9C66-87F4A9A206E1">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-22 00:31:25 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Name" id="4FF907EA-9092-A960-B4F5-6A26408B121A">
+<createdBy>91961</createdBy>
+<createdTime>2024-04-08 12:36:39 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="386D6437-06B4-0EA8-3979-EA7C835B98B1" name="TeamManager_PK">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-22 00:31:25 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>FB7ABAB1-0B38-FB6B-243B-1B31A821D2B2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

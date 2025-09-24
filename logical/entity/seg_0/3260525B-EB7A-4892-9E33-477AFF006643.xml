@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="3260525B-EB7A-4892-9E33-477AFF006643" name="SupportStaff">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-18 14:23:55 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="SupportStaffID" id="884E83F5-11B2-F40E-A8C4-EA616ADBA0BE">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-18 14:24:03 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Age" id="40CE6EB8-79EB-A532-0A24-621C41D84048">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-18 14:25:06 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Role" id="23284C81-ADE8-2BEA-2A04-11B0B6C3D558">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-18 14:25:34 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Name" id="E05505BD-65DC-F2B4-C0D9-3EA1A80AA245">
+<createdBy>91961</createdBy>
+<createdTime>2024-04-08 12:37:26 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="FFA5B615-6118-278B-ED69-15F38B658AB7" name="SupportStaff_PK">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-18 14:24:23 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>884E83F5-11B2-F40E-A8C4-EA616ADBA0BE</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

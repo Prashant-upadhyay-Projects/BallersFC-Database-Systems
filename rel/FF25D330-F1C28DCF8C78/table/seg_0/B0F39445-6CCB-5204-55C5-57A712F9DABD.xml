@@ -1,0 +1,171 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B0F39445-6CCB-5204-55C5-57A712F9DABD" name="TrainingDay">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>0DE87C65-0F01-B81F-BDE3-36A66B7804BD</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="TrainingDayID" id="B00858DE-B5BA-E997-FF6D-F1AB0D9D3D30">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>5E413EB2-AA2B-8963-CC2E-B57A781C5B98</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Training Date" id="02D47FE5-F54E-FD9B-C0B5-7EFD11F67690">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>F93976B2-E8F0-D4E9-FDAA-D1A19C67F7C3</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Location" id="A2A35A68-DDC2-C430-C60A-FE1346822B7C">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>B5F4483F-8098-3382-85E1-A570615899CD</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>4</dataTypeSize>
+<ownDataTypeParameters>4,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Guest_GuestID" id="77CF4C98-3EFF-74AA-0E66-0C0A80FB1421">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>CEAC625F-C86A-0035-62E6-24590432F2DE</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F425D9DB-2F94-243D-53F1-4F6B6122BA51" referredColumn="0515853E-8403-B980-A06C-27A846ECD00C"/>
+</associations>
+</Column>
+<Column name="TeamManager_TeamManagementID" id="7447CADE-C142-2F46-3436-C9B1881BEE9E">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>74C7D197-7E3C-5019-5896-F1D8C6B4FF74</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E8F2F677-0E34-1BC7-9881-F2CB98E0AC35" referredColumn="592A73D9-2E79-5F84-3544-F894B0AAAE81"/>
+</associations>
+</Column>
+<Column name="SupportStaff_SupportStaffID" id="E0CFAC28-5176-2489-F3D7-8E3317CBFBDD">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>05B7AEA3-5E1A-4809-7787-0B4AB70AC8EF</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0B6B23DC-57C5-F8DE-EFA5-AD4F08FFCB4B" referredColumn="565CABAC-51B7-1720-9108-1D98ACA5353B"/>
+</associations>
+</Column>
+<Column name="Player_PlayerID" id="F68E4043-A691-B8A6-D48F-429D57E69AE1">
+<createdBy>91961</createdBy>
+<createdTime>2024-04-01 12:56:21 UTC</createdTime>
+<generatorID>41B5C740-87BC-FD00-136F-9C18FE9C826C</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D7D0D0BC-FD54-2CAB-215C-5B568B67BE44" referredColumn="47D2A610-EC7C-5BFD-8DE8-7A61D8020DA3"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B351971D-39FE-041A-16A9-E1381612769F" name="TrainingDay_PK">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>5317E007-B033-10BC-B60C-58AFCEC535F0</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B00858DE-B5BA-E997-FF6D-F1AB0D9D3D30"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3AA10D2C-5214-7895-5576-1727073170E5" name="TrainingDay_TeamManager_FK">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>104866EA-3C4A-D5B6-0957-58DCF5D6ADE0</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7447CADE-C142-2F46-3436-C9B1881BEE9E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DC474269-370C-85C8-3632-6D3AEAD1BE7A" name="TrainingDay_SupportStaff_FK">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>71D2800C-CC49-04AE-DDDF-9CBBEFFFA225</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E0CFAC28-5176-2489-F3D7-8E3317CBFBDD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E6A4EA7C-8A66-7C28-FDDB-E6774166A66E" name="TrainingDay_Guest_FK">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>CC39F82E-5A5A-CD2B-AA7F-54D0D7DE735A</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="77CF4C98-3EFF-74AA-0E66-0C0A80FB1421"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="190ACDAF-DE2D-E4B8-DD17-E341802001A3" name="TrainingDay_Player_FK">
+<createdBy>91961</createdBy>
+<createdTime>2024-04-01 12:56:21 UTC</createdTime>
+<generatorID>E6779597-1E50-1473-6AF8-ABB1FBC9DE5E</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F68E4043-A691-B8A6-D48F-429D57E69AE1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

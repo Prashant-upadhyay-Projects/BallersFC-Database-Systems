@@ -1,0 +1,134 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="0DE87C65-0F01-B81F-BDE3-36A66B7804BD" name="TrainingDay">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-08 14:43:43 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="TrainingDayID" id="5E413EB2-AA2B-8963-CC2E-B57A781C5B98">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-08 14:44:17 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Training Date" id="F93976B2-E8F0-D4E9-FDAA-D1A19C67F7C3">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-08 14:44:46 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Location" id="B5F4483F-8098-3382-85E1-A570615899CD">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-08 14:45:53 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>4</dataTypeSize>
+<ownDataTypeParameters>4,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Guest GuestID" id="CEAC625F-C86A-0035-62E6-24590432F2DE">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-18 14:27:31 UTC</createdTime>
+<generatorID>CC39F82E-5A5A-CD2B-AA7F-54D0D7DE735A</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<referedAttribute>9626C1FD-94B3-98B1-D1FD-1D099F34B0B1</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="TeamManager TeamManagementID" id="74C7D197-7E3C-5019-5896-F1D8C6B4FF74">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-22 00:33:32 UTC</createdTime>
+<generatorID>104866EA-3C4A-D5B6-0957-58DCF5D6ADE0</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<referedAttribute>FB7ABAB1-0B38-FB6B-243B-1B31A821D2B2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="SupportStaff SupportStaffID" id="05B7AEA3-5E1A-4809-7787-0B4AB70AC8EF">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-22 00:34:00 UTC</createdTime>
+<generatorID>71D2800C-CC49-04AE-DDDF-9CBBEFFFA225</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<referedAttribute>884E83F5-11B2-F40E-A8C4-EA616ADBA0BE</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Player PlayerID" id="41B5C740-87BC-FD00-136F-9C18FE9C826C">
+<createdBy>91961</createdBy>
+<createdTime>2024-04-01 12:53:02 UTC</createdTime>
+<generatorID>E6779597-1E50-1473-6AF8-ABB1FBC9DE5E</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<referedAttribute>ACF0501C-CEBF-9053-EF18-612FDE001960</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="5317E007-B033-10BC-B60C-58AFCEC535F0" name="TrainingDay PK">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-18 14:21:21 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>5E413EB2-AA2B-8963-CC2E-B57A781C5B98</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

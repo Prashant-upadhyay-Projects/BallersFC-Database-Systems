@@ -1,0 +1,116 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="4E992D12-C6DB-F2D6-C620-17D85F96B3BC" name="Player">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-08 14:24:42 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="PlayerID" id="ACF0501C-CEBF-9053-EF18-612FDE001960">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-08 14:26:34 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Name" id="AD8B90A9-8E5D-352C-429D-66A8D3EBB2FE">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-08 14:27:50 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LogDes-1768A872-F385-FDBA-D95E-0CB63F5908E2@LOGDT10045</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Position" id="15AA80CE-F34B-71D4-9464-EFD28B90FB81">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-08 14:28:20 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Age" id="DFD3632B-F087-3E90-2477-378B6FD11059">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-08 14:29:31 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="InjuryStatus" id="B3037945-E1D4-60BE-75D3-B86B5AAF141D">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-08 14:30:11 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>150,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Team Status" id="22B8A475-6DE0-1486-7D14-1B9F46A55829">
+<createdBy>91961</createdBy>
+<createdTime>2024-04-08 12:56:40 UTC</createdTime>
+<generatorID>C0AAAF7D-BE71-62FB-E445-B624ABAF98A9</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="C6412F10-ECB3-B647-A72F-B7AF78F95DD8" name="Player_PK">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-08 14:27:18 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>ACF0501C-CEBF-9053-EF18-612FDE001960</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

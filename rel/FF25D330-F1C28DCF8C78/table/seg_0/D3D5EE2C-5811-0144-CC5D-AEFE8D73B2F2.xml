@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D3D5EE2C-5811-0144-CC5D-AEFE8D73B2F2" name="TeamManager">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>2D6B93A3-66EF-A0CA-2DD1-ADD03DA93D1D</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="TeamManagementID" id="592A73D9-2E79-5F84-3544-F894B0AAAE81">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>FB7ABAB1-0B38-FB6B-243B-1B31A821D2B2</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Age" id="866F197F-5821-58EE-1136-438233C45AC4">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>A678B1FE-E405-EEA5-3B72-555E0C77A357</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Role" id="B93E7F02-2DBA-9B04-ADF1-CA927279BAE3">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>B79A771E-557D-5FFD-9C66-87F4A9A206E1</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Name" id="22369A53-7865-00D5-3BA8-7BB87A0ED63B">
+<createdBy>91961</createdBy>
+<createdTime>2024-04-08 12:39:13 UTC</createdTime>
+<generatorID>4FF907EA-9092-A960-B4F5-6A26408B121A</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B71B18DE-9BB1-0A83-875B-2EE446EDF031" name="TeamManager_PK">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>386D6437-06B4-0EA8-3979-EA7C835B98B1</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="592A73D9-2E79-5F84-3544-F894B0AAAE81"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

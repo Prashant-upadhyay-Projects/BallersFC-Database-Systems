@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="423D1FF8-3E1A-33AE-8C66-D605CB5486B0" name="Player">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>4E992D12-C6DB-F2D6-C620-17D85F96B3BC</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="PlayerID" id="47D2A610-EC7C-5BFD-8DE8-7A61D8020DA3">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>ACF0501C-CEBF-9053-EF18-612FDE001960</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Name" id="914EAB03-988D-309D-F18B-09AED68AEB81">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>AD8B90A9-8E5D-352C-429D-66A8D3EBB2FE</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LogDes-1768A872-F385-FDBA-D95E-0CB63F5908E2@LOGDT10045</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Position" id="543CE9F6-D07E-C6DF-9603-FD919FA4742C">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>15AA80CE-F34B-71D4-9464-EFD28B90FB81</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Age" id="4D69B6E2-BE2B-97B3-BD18-4E1FEC8F2DDA">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>DFD3632B-F087-3E90-2477-378B6FD11059</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="InjuryStatus" id="A51138E1-D308-00CC-8418-95FA3AF79B13">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>B3037945-E1D4-60BE-75D3-B86B5AAF141D</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>150,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Team Status" id="C0AAAF7D-BE71-62FB-E445-B624ABAF98A9">
+<createdBy>91961</createdBy>
+<createdTime>2024-04-08 12:53:44 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B0205B09-5E6A-B167-E1B2-F803F532B5F4" name="Player_PK">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>C6412F10-ECB3-B647-A72F-B7AF78F95DD8</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="47D2A610-EC7C-5BFD-8DE8-7A61D8020DA3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

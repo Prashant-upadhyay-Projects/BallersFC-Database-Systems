@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="660D252A-CCF1-476A-D81B-EA0A3AAA6F7F" name="Guest">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>56CD749F-0F93-0B41-EB79-E032A017A391</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="GuestID" id="0515853E-8403-B980-A06C-27A846ECD00C">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>9626C1FD-94B3-98B1-D1FD-1D099F34B0B1</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Name" id="654CC983-E38F-BE73-E276-33DA331D0595">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>5C799219-5C67-F2F4-CDDC-3DFA6411B3FD</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Affiliation" id="D5177480-6E3D-CB03-4ECD-E0E33A22B68C">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>9F7E9A9A-3442-AF88-EF8D-0DBD6B2C6B56</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>150,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="291F8A1D-E2D1-9987-38C8-D5F4A8716B70" name="Guest_PK">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-29 20:17:22 UTC</createdTime>
+<generatorID>0F94A922-CB8B-F220-B013-DC08F61F0470</generatorID>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0515853E-8403-B980-A06C-27A846ECD00C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

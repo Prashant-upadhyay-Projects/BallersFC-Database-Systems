@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="TrainingDay TeamManager FK" directorySegmentName="seg_0" id="104866EA-3C4A-D5B6-0957-58DCF5D6ADE0">
+<createdBy>91961</createdBy>
+<createdTime>2024-03-22 00:33:32 UTC</createdTime>
+<ownerDesignName>Database Assignment</ownerDesignName>
+<engineerTo>
+<item key="FF25D330-B5D5-1028-9A6C-F1C28DCF8C78" value="true"/>
+</engineerTo>
+<sourcePk>386D6437-06B4-0EA8-3979-EA7C835B98B1</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>2D6B93A3-66EF-A0CA-2DD1-ADD03DA93D1D</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>0DE87C65-0F01-B81F-BDE3-36A66B7804BD</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
